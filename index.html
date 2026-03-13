@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – ID Scanner</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f5f5f7;
+      color: #1d1d1f;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #000;
+      color: #fff;
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      margin-top: 0.4rem;
+      font-size: 0.95rem;
+      color: #a1a1a6;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem 4rem;
+    }
+
+    section {
+      background: #fff;
+      border-radius: 18px;
+      padding: 2rem 2.25rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,.06);
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+      color: #1d1d1f;
+    }
+
+    p { margin-bottom: 0.75rem; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      margin: 0.5rem 0 0.75rem 1.25rem;
+    }
+
+    ul li { margin-bottom: 0.35rem; }
+
+    a { color: #0071e3; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .badge {
+      display: inline-block;
+      background: #e8f5e9;
+      color: #2e7d32;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.2rem 0.65rem;
+      border-radius: 100px;
+      margin-bottom: 0.75rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: #6e6e73;
+      padding: 1.5rem 1rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ID Scanner</h1>
+  <p>Privacy Policy</p>
+</header>
+
+<main>
+
+  <section>
+    <span class="badge">100% On-Device</span>
+    <h2>Our Commitment to Your Privacy</h2>
+    <p>
+      ID Scanner is built with privacy as a core design principle. The app scans driver's
+      licenses and government-issued IDs solely to help you verify age and identity for
+      legitimate access-control purposes. All data stays on your device — we never collect,
+      transmit, or sell any personal information.
+    </p>
+  </section>
+
+  <section>
+    <h2>What Data Is Processed</h2>
+    <p>When you scan an ID, the following fields may be read from the barcode:</p>
+    <ul>
+      <li>Full name (first, middle, last)</li>
+      <li>Date of birth</li>
+      <li>Driver's license / ID number</li>
+      <li>Gender</li>
+      <li>Address (street, city, state, postal code, country)</li>
+      <li>Issue date and expiration date</li>
+    </ul>
+    <p>
+      This information is parsed on-device using Apple's Vision framework and stored
+      locally via SwiftData. No data leaves your device.
+    </p>
+  </section>
+
+  <section>
+    <h2>Data Storage &amp; Retention</h2>
+    <p>
+      All scan records, including personally identifiable information (PII), are stored
+      exclusively in the app's private SwiftData container on your device. Data is
+      protected by iOS's standard app-sandbox and device encryption.
+    </p>
+    <p>
+      You can delete individual scan records or clear all history at any time from within
+      the app. Uninstalling the app permanently removes all stored data.
+    </p>
+  </section>
+
+  <section>
+    <h2>Data Sharing</h2>
+    <p>
+      We do <strong>not</strong> share, sell, rent, or transmit any personal data to third
+      parties. The app has no network communication, analytics SDKs, advertising SDKs, or
+      crash-reporting services that transmit personal data.
+    </p>
+  </section>
+
+  <section>
+    <h2>Camera Usage</h2>
+    <p>
+      ID Scanner requests access to your device's camera solely to scan the PDF417 barcode
+      on the back of an ID. Camera frames are processed in real time on-device and are
+      never stored, recorded, or transmitted.
+    </p>
+  </section>
+
+  <section>
+    <h2>Children's Privacy</h2>
+    <p>
+      ID Scanner is intended for use by businesses and individuals performing age
+      verification. The app is not directed at children under the age of 13, and we do not
+      knowingly collect data from children.
+    </p>
+  </section>
+
+  <section>
+    <h2>Changes to This Policy</h2>
+    <p>
+      If we make material changes to this privacy policy, we will update the "Last updated"
+      date below and, where appropriate, provide notice through the app or the App Store
+      listing.
+    </p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>
+      If you have questions or concerns about this privacy policy, please open an issue or
+      contact us at:
+    </p>
+    <p><a href="https://github.com/bariscansertkaya/idscanner-privacy/issues">github.com/bariscansertkaya/idscanner-privacy/issues</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Last updated: March 13, 2026 &nbsp;·&nbsp; ID Scanner by Barış Can Sertkaya</p>
+</footer>
+
+</body>
+</html>
